@@ -90,3 +90,13 @@ with open('{}/app_ids_strict.txt'.format(folder_name), 'w') as f:
   for i in sorted(l_strict):
     f.write(str(i) + '\n')
 ```
+
+## Verification
+
+The snippets above are automated in `scripts/verify_data.py`, which also checks the consistency of every appID list:
+
+```bash
+python3 scripts/verify_data.py          # verify only (used by CI)
+python3 scripts/verify_data.py --write  # regenerate the derived files
+python3 scripts/verify_data.py --stats  # print dataset statistics as Markdown
+```
