@@ -25,6 +25,23 @@ Here is an example of a logo:
 
 ![Example of a logo][logo-example]
 
+### Statistics
+
+The following statistics are computed from the appID lists, with `python3 scripts/verify_data.py --stats`:
+
+| Stage | AppIDs | % of queried |
+| --- | ---: | ---: |
+| Queried (unique) | 47,705 | 100.0% |
+| With a logo | 17,659 | 37.0% |
+| With a banner | 17,492 | 36.7% |
+| With both | 16,443 | 34.5% |
+| Strict (both, without duplicates) | 16,231 | 34.0% |
+
+| Image kind | Duplicates | Safe to remove |
+| --- | ---: | ---: |
+| Logos | 178 | 98 |
+| Banners | 114 | 63 |
+
 ## Filtering
 
 The filtering consists in the removal of:
